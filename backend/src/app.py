@@ -15,6 +15,7 @@ from src.middleware import limit_body, request_context
 from src.models import audit
 from src.routes import auth, datasets, reviews, runs
 from src.security import require
+from src.shiftcommit import routes as shift_commitment
 
 
 @asynccontextmanager
@@ -39,7 +40,8 @@ app = FastAPI(title=contract.TITLE, description=contract.WORKFLOW, version="1.0.
 configure_errors(app)
 app.middleware("http")(limit_body)
 app.middleware("http")(request_context)
-for router in (auth.router, datasets.router, runs.router, reviews.router):
+for router in (auth.router, datasets.router, runs.router, reviews.router,
+               shift_commitment.router):
     app.include_router(router, prefix="/api")
 
 
@@ -60,6 +62,18 @@ def workflow():
         "observation": contract.Observation.model_json_schema(),
         "parameters": contract.Parameters.model_json_schema(),
         "handoff_rule": decision.RULE, "handoff_route": "/api/runs/{run_id}/release/textile-package-pairings",
+        "shift_commitment": {
+            "prefix": "/api/shift-commitment",
+            "method": "empirical_joint_paired_shifts",
+            "threshold": ">= 9/10 scenarios fully matched",
+            "routes": [
+                "GET /case", "GET /joint-distribution", "GET /readback",
+                "GET /orders/{order_id}/readback",
+                "POST /orders/{order_id}/accept",
+                "POST /emergency-issues", "POST /evaluate",
+            ],
+            "artifact": "backend/demo/shift_commitment/READBACK.md",
+        },
     }
 
 

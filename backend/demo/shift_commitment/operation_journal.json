@@ -1,0 +1,217 @@
+[
+  {
+    "seq": 1,
+    "at": "2026-12-02T22:30:00+08:00",
+    "kind": "order.accepted",
+    "order_id": "NEW-01",
+    "detail": {
+      "coverage": {
+        "total_scenarios": 40,
+        "covered_scenarios": 39,
+        "coverage": "39/40",
+        "coverage_ratio": 0.975,
+        "threshold_ratio": 0.9,
+        "threshold_rule": ">= 9/10",
+        "passes": true,
+        "failing_shift_ids": [
+          "S-040"
+        ]
+      },
+      "actor": "duty-officer",
+      "key": "run-accept-NEW-01"
+    }
+  },
+  {
+    "seq": 2,
+    "at": "2026-12-02T22:30:00+08:00",
+    "kind": "order.accepted",
+    "order_id": "NEW-02",
+    "detail": {
+      "coverage": {
+        "total_scenarios": 40,
+        "covered_scenarios": 39,
+        "coverage": "39/40",
+        "coverage_ratio": 0.975,
+        "threshold_ratio": 0.9,
+        "threshold_rule": ">= 9/10",
+        "passes": true,
+        "failing_shift_ids": [
+          "S-040"
+        ]
+      },
+      "actor": "duty-officer",
+      "key": "run-accept-NEW-02"
+    }
+  },
+  {
+    "seq": 3,
+    "at": "2026-12-02T22:30:00+08:00",
+    "kind": "order.accepted",
+    "order_id": "NEW-03",
+    "detail": {
+      "coverage": {
+        "total_scenarios": 40,
+        "covered_scenarios": 37,
+        "coverage": "37/40",
+        "coverage_ratio": 0.925,
+        "threshold_ratio": 0.9,
+        "threshold_rule": ">= 9/10",
+        "passes": true,
+        "failing_shift_ids": [
+          "S-017",
+          "S-027",
+          "S-040"
+        ]
+      },
+      "actor": "duty-officer",
+      "key": "run-accept-NEW-03"
+    }
+  },
+  {
+    "seq": 4,
+    "at": "2026-12-02T22:30:00+08:00",
+    "kind": "order.rejected",
+    "order_id": "NEW-04",
+    "detail": {
+      "coverage": {
+        "total_scenarios": 40,
+        "covered_scenarios": 33,
+        "coverage": "33/40",
+        "coverage_ratio": 0.825,
+        "threshold_ratio": 0.9,
+        "threshold_rule": ">= 9/10",
+        "passes": false,
+        "failing_shift_ids": [
+          "S-007",
+          "S-017",
+          "S-027",
+          "S-031",
+          "S-033",
+          "S-035",
+          "S-040"
+        ]
+      },
+      "actor": "duty-officer",
+      "key": "run-accept-NEW-04"
+    }
+  },
+  {
+    "seq": 5,
+    "at": "2026-12-02T22:30:00+08:00",
+    "kind": "order.rejected",
+    "order_id": "NEW-05",
+    "detail": {
+      "coverage": {
+        "total_scenarios": 40,
+        "covered_scenarios": 35,
+        "coverage": "35/40",
+        "coverage_ratio": 0.875,
+        "threshold_ratio": 0.9,
+        "threshold_rule": ">= 9/10",
+        "passes": false,
+        "failing_shift_ids": [
+          "S-017",
+          "S-022",
+          "S-027",
+          "S-031",
+          "S-040"
+        ]
+      },
+      "actor": "duty-officer",
+      "key": "run-accept-NEW-05"
+    }
+  },
+  {
+    "seq": 6,
+    "at": "2026-12-02T22:30:00+08:00",
+    "kind": "order.rejected",
+    "order_id": "NEW-06",
+    "detail": {
+      "coverage": {
+        "total_scenarios": 40,
+        "covered_scenarios": 17,
+        "coverage": "17/40",
+        "coverage_ratio": 0.425,
+        "threshold_ratio": 0.9,
+        "threshold_rule": ">= 9/10",
+        "passes": false,
+        "failing_shift_ids": [
+          "S-001",
+          "S-003",
+          "S-004",
+          "S-006",
+          "S-008",
+          "S-010",
+          "S-011",
+          "S-012",
+          "S-013",
+          "S-014",
+          "S-015",
+          "S-017",
+          "S-018",
+          "S-020",
+          "S-021",
+          "S-022",
+          "S-023",
+          "S-025",
+          "S-026",
+          "S-027",
+          "S-028",
+          "S-039",
+          "S-040"
+        ]
+      },
+      "actor": "duty-officer",
+      "key": "run-accept-NEW-06"
+    }
+  },
+  {
+    "seq": 7,
+    "at": "2026-12-02T22:30:00+08:00",
+    "kind": "emergency.issue_blocked",
+    "order_id": "NEW-01",
+    "detail": {
+      "garment_id": "EMG-01",
+      "coverage": {
+        "total_scenarios": 40,
+        "covered_scenarios": 35,
+        "coverage": "35/40",
+        "coverage_ratio": 0.875,
+        "threshold_ratio": 0.9,
+        "threshold_rule": ">= 9/10",
+        "passes": false,
+        "failing_shift_ids": [
+          "S-007",
+          "S-010",
+          "S-017",
+          "S-022",
+          "S-027"
+        ]
+      }
+    }
+  },
+  {
+    "seq": 9,
+    "at": "2026-12-02T22:30:00+08:00",
+    "kind": "emergency.issued",
+    "order_id": "NEW-03",
+    "detail": {
+      "garment_id": "EMG-01",
+      "post_coverage": {
+        "total_scenarios": 40,
+        "covered_scenarios": 37,
+        "coverage": "37/40",
+        "coverage_ratio": 0.925,
+        "threshold_ratio": 0.9,
+        "threshold_rule": ">= 9/10",
+        "passes": true,
+        "failing_shift_ids": [
+          "S-017",
+          "S-027",
+          "S-040"
+        ]
+      },
+      "key": "run-issue-NEW-03-EMG-01"
+    }
+  }
+]
